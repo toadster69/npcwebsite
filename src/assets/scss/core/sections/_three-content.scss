@@ -1,0 +1,116 @@
+.three-content-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1vw; /* Khoảng cách giữa các khung */
+    padding: 20px;
+    padding-left: 0px;
+    padding-right: 0px;
+}
+
+.three-content {
+    background-color: #FFFFFF; /* Nền màu trắng */
+    margin: 0; /* Loại bỏ khoảng cách trên và dưới */
+    padding: 0; /* Loại bỏ padding nếu có */
+}
+
+.three-content-box {
+    flex: 1;
+    padding: 5px 5px 2%; /* Thay đổi padding-bottom thành 2% */
+    text-align: center;
+    background-color: #f0f0f0; /* Màu nền tùy chọn */
+}
+
+.three-content-box img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto; /* Căn giữa hình ảnh */
+    transform: scale(0.70); /* Thu nhỏ kích thước hình ảnh xuống 70% */
+    transition: transform 0.3s ease; /* Thêm hiệu ứng chuyển tiếp nếu cần */
+}
+
+.three-button {
+    width: 77%;
+    margin-top: 10px;
+    background: #7A41D8 0% 0% no-repeat padding-box;
+    box-shadow: 0px 3px 15px #00000096;
+    border: 6px solid #FFFFFF;
+    border-radius: 20px;
+    text-align: center;
+    font: normal normal normal 50px/65px BoldenVan;
+    letter-spacing: 1.3px;
+    color: #FFFFFF;
+    text-transform: uppercase;
+    padding: 10px;
+    cursor: pointer;
+}
+
+/* Các màu sắc cho mỗi nút */
+.three-button.media-button {
+    background: #C286D3;
+}
+
+.three-button.lord-button {
+    background: #A5C0F7;
+}
+
+.three-button.game-button {
+    background: #C286D3;
+}
+
+/* Ghi đè padding cho box đầu tiên và cuối cùng */
+.media-box {
+    padding-left: 0;
+}
+
+.game-box {
+    padding-right: 0;
+}
+@media (max-height: 933px) and (max-width: 431px) {	    
+    .three-content-inner {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 15px; /* Giảm khoảng cách giữa các khung */
+        padding-bottom: 10px;
+        padding-left: 0;
+        padding-right: 0;
+        padding-top: 10px;
+    }
+
+    .three-content-box {
+        width: 100%;
+        height: auto;
+        padding: 10px 0; /* Điều chỉnh padding để các box không bị chồng lên nhau */
+    }
+
+    .three-content-box img {
+        width: 100%; 
+        height: auto;
+        max-height: 400px; 
+        transform: scale(0.6); 
+        margin-top: -79px;
+        padding: 0px;
+        margin-bottom: -27px;
+    }
+
+    .three-button {
+        width: 65%;
+        font-size: 28px; /* Điều chỉnh kích thước chữ */
+        padding-bottom: 0px;
+        padding-top: 0px;
+        margin-top: -58px;
+        margin-bottom: 30px;
+        border: 10px solid #FFFFFF;
+        border-radius: 40px;
+    }
+
+    .media-box {
+        padding-left: 0;
+    }
+
+    .game-box {
+        padding-right: 0;
+    }
+}

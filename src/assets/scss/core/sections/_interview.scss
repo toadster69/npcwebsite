@@ -1,0 +1,92 @@
+
+.button-container {
+    display: flex;
+    justify-content: center; /* Căn giữa theo chiều ngang */
+    align-items: center;     /* Căn giữa theo chiều dọc */
+    height: 100%;            /* Chiều cao của container bằng với chiều cao của phần tử cha */
+  }
+  
+.become-mobile-button {
+  width: 200%; /* Đảm bảo nút không vượt quá container */
+  margin: 0 auto; /* Trung tâm hóa nút trong container */
+  background: #7A41D8;
+  box-shadow: 0px 3px 15px #00000096;
+  border: 6px solid #FFFFFF;
+  border-radius: 20px;
+  text-align: center;
+  font: normal normal normal 45px/45px BoldenVan;
+  letter-spacing: 1.3px;
+  color: #FFFFFF;
+  text-transform: uppercase;
+  padding: 10px;
+  transform: translateX(90px); 
+  white-space: nowrap;
+  cursor: pointer;
+}
+.interview-section-mobile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    height: 32vh;
+    width: 100vw;
+    overflow: hidden;
+    background-image: url(../../assets/images/background-mobile.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+  
+    .become-npc-button {
+        width: 100%;
+        background: #7A41D8 0% 0% no-repeat padding-box;
+        box-shadow: 0px 3px 15px #00000096;
+        border: 6px solid #FFFFFF;
+        border-radius: 20px;
+        text-align: center;
+        font: normal normal normal 50px/65px BoldenVan;
+        letter-spacing: 1.3px;
+        color: #FFFFFF;
+        text-transform: uppercase;
+        height: 90px;
+        align-items: center;
+        margin-top: 10px; // Thay đổi nếu cần thiết để căn chỉnh vị trí của button
+    }
+  
+    .sun-image-container {
+      position: absolute;
+      top: 10%;
+      left: 50%;
+      transform: translate(-50%, 0);
+      z-index: 5;
+    }
+  
+    .sun-image {
+      width: 20vw; // Có thể điều chỉnh kích thước nếu cần
+      height: auto;
+    }
+  }
+  
+@media (max-height: 933px) and (max-width: 431px) {	
+    .become-mobile-button {
+        width: 90%;
+        margin-top: -58px;
+        background: #7A41D8 0% 0% no-repeat padding-box;
+        box-shadow: 0px 3px 15px #00000096;
+        border: 6px solid #FFFFFF;
+        border-radius: 17px;
+        text-align: center;
+        font: normal normal normal 20px/25px BoldenVan;
+        letter-spacing: 1.3px;
+        color: #FFFFFF;
+        text-transform: uppercase;
+        justify-content: center;
+        padding: 10px;
+        cursor: pointer;
+        transform: translateX(110px);
+    }
+    .interview-padding-bottom {
+      padding-bottom: 20px;
+      background-color: #FFFFFF;
+      margin-top: -40px;
+    }
+}

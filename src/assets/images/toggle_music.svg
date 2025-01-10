@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="0 0 56 56">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #c286d3;
+        stroke: #fff;
+        stroke-width: 3px;
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+
+      .cls-3 {
+        stroke: none;
+      }
+
+      .cls-4 {
+        fill: none;
+      }
+    </style>
+  </defs>
+  <g id="toggle_music" transform="translate(3 3)">
+    <g id="Rectangle_205" data-name="Rectangle 205" class="cls-1">
+      <rect class="cls-3" width="50" height="50" rx="9"/>
+      <rect class="cls-4" x="-1.5" y="-1.5" width="53" height="53" rx="10.5"/>
+    </g>
+    <path id="FontAwsome_music_" data-name="FontAwsome (music)" class="cls-2" d="M22.05.1l-15,4.429A1.5,1.5,0,0,0,6,5.959V18.213a6.516,6.516,0,0,0-1.5-.184c-2.485,0-4.5,1.344-4.5,3s2.016,3,4.5,3,4.5-1.344,4.5-3V10.075L21,6.559v8.654a6.488,6.488,0,0,0-1.5-.184c-2.485,0-4.5,1.344-4.5,3s2.016,3,4.5,3,4.5-1.343,4.5-3V1.528A1.5,1.5,0,0,0,22.05.1Z" transform="translate(11 12.97)"/>
+  </g>
+</svg>

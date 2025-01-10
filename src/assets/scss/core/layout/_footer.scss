@@ -1,0 +1,416 @@
+.site-footer {
+	position: relative;
+	background: #B994F4;
+	padding: 0; /* Loại bỏ padding nếu có */
+	margin: 0; /* Loại bỏ margin nếu có */
+	
+	&::before {
+		content: '';
+		position: absolute;
+		bottom: 0;
+		left: 0;
+		width: 100%;
+		height: 100%;
+		background: color-bg(footer);
+		z-index: -3;
+	}
+}
+
+.site-footer-inner {
+	padding: $footer--padding__mobile 0;
+}
+
+.footer-top {
+	padding-bottom: $footer-inner--padding-v / 2;
+}
+
+.footer-bottom {
+	padding-top: $footer-inner--padding-v / 2 + 4;
+}
+
+.footer-blocks {
+	display: flex;
+	flex-wrap: wrap;
+	margin-right: -($footer-block--padding_h / 2);
+	margin-left: -($footer-block--padding_h / 2);
+	margin-top: -($footer-block--padding_v / 2);
+
+	&:last-of-type {
+		margin-bottom: -($footer-block--padding_v / 2) + $footer-blocks--padding;
+	}
+
+	&:not(:last-of-type) {
+		margin-bottom: ($footer-block--padding_v / 2);
+	}
+}
+
+.footer-block {
+	flex-grow: 1;
+	flex-basis: $footer-block--min-width;
+	box-sizing: content-box;
+	padding: $footer-block--padding_v / 2 $footer-block--padding_h / 2;
+
+	* {
+		box-sizing: border-box;
+	}
+
+	ul li {
+
+		&:not(:last-child) {
+			margin-bottom: $footer-block-list-padding;
+		}
+	}
+
+	a {
+		@include anchor-aspect(footer-block);
+		@include font-weight(footer-block-link);
+		text-transform: $link-footer-block--transform;
+
+		.invert-color & {
+			@include anchor-aspect(footer-block, inverse);
+		}
+	}
+}
+
+.footer-block-title {
+	@include font-size(block-title);
+	@include font-weight(block-title);
+	color: color(block-title);
+	text-transform: $footer-block-title--transform;
+	margin-bottom: $footer-block-title-padding;
+
+	.invert-color & {
+		color: color(block-title-inverse);
+	}
+}
+
+
+.footer-nav {
+
+	a {
+		display: flex;
+	}
+
+	ul {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		align-items: center;
+		white-space: nowrap;
+		margin-bottom: 0;
+	}
+}
+
+.footer-social {
+    background: #4A267D 0% 0% no-repeat padding-box;
+    border-top: 20px solid #FFFFFF; // Thêm viền trắng ở trên
+
+
+	ul {
+		margin-right: -($footer-social--inner-padding + $footer-social--outer-padding-h);
+		margin-left: -($footer-social--inner-padding + $footer-social--outer-padding-h);
+	}
+
+	li {
+		padding: 0 $footer-social--outer-padding-h;
+	}
+
+	a {
+		padding: $footer-social--inner-padding;
+
+		svg {
+			fill: color-icon(social);
+			transition: fill .15s ease;
+
+			.invert-color & {
+				fill: color-icon(social-inverse);
+			}
+		}
+
+		&:hover {
+
+			svg {
+				fill: color-icon(social-hover);
+
+				.invert-color & {
+					fill: color-icon(social-hover-inverse);
+				}
+			}
+		}
+	}
+}
+
+.footer-nav {
+	margin-right: -$footer-nav--padding-h;
+	margin-left: -$footer-nav--padding-h;
+
+	a {
+		@include anchor-aspect(footer);
+		@include font-weight(footer-link);
+		text-transform: $link-footer--transform;
+		padding: 0 $footer-nav--padding-h;
+
+		.invert-color & {
+			@include anchor-aspect(footer, inverse);
+		}
+	}
+}
+
+@include media('<=medium') {
+
+	.footer-top,
+	.footer-bottom {
+
+		>*:not(:last-child) {
+			margin-bottom: $footer-inner--padding-v;
+		}
+	}
+}
+
+@include media('>medium') {
+
+	@if ($footer--padding__mobile !=$footer--padding__desktop ) {
+
+		.site-footer-inner {
+			padding: $footer--padding__desktop 0;
+		}
+	}
+
+	.footer-top,
+	.footer-bottom {
+
+		&.space-between {
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+		}
+	}
+
+	.footer-top,
+	.footer-bottom {
+
+		&.invert-order-desktop {
+
+			>*:first-child {
+				order: 1;
+			}
+		}
+	}
+}
+
+.footer-loop {
+    text-align: center;
+    font: normal normal normal 50px/65px BoldenVan;
+    letter-spacing: 1.3px;
+    color: #FFFFFF;
+    text-transform: uppercase;
+    overflow: hidden;
+    white-space: nowrap;
+    position: relative;
+    width: 100%;
+    background: #A5C0F7;
+    padding: 0px;
+	padding-bottom: 0px; /* Thay đổi giá trị padding để tạo khoảng cách */
+    background-clip: content-box;
+    margin-top: 0;
+}
+
+.footer-loop-nav {
+	background: white;
+}
+
+.footer-custom {
+	justify-content: center !important;
+
+	.footer-member {
+		margin-right: 0px;
+		font: normal normal bold 20px/33px Fungis-custom;
+		letter-spacing: 0px;
+		color: #4A267D;
+		display: flex;
+
+		// &::before {
+		// 	content: ': ';
+		// 	margin-right: 5px; /* Khoảng cách giữa dấu : và tên */
+		// }
+
+		.footer-member-name {
+			margin-left: 4px;
+			margin-right: 4px;
+			font: normal normal bold 20px/33px Fungis-custom;
+			letter-spacing: 0px;
+			color: #FFFFFF;
+		}
+	}
+
+	.footer-right-image {
+		position: absolute;
+		right: 2%;
+		bottom: 10%;
+		width: 238px;
+		height: 265px;
+	}
+}
+
+.card-footer-group {
+	display: flex;
+	justify-content: center;
+	margin-bottom: 50px;
+
+	.card-footer {
+		padding: 10px;
+		width: 341px;
+		height: 343px;
+		background: #B994F3 0% 0% no-repeat padding-box;
+		border: 4px solid #FFFFFF;
+		border-radius: 21px;
+		margin: 10px;
+
+		.title {
+			margin-top: 12px;
+			font: normal normal normal 25px/32px BoldenVan;
+			letter-spacing: 0.65px;
+			color: #FFFFFF;
+			text-transform: uppercase;
+			opacity: 1;
+			text-align: center;
+		}
+
+		.body {
+			display: flex;
+			justify-content: center; /* Căn giữa icon theo chiều ngang */
+			align-items: center; /* Căn giữa icon theo chiều dọc */
+			gap: 10px; /* Khoảng cách giữa các icon */
+
+			img {
+				background: #4A267D 0% 0% no-repeat padding-box;
+				padding: 10px;
+				border-radius: 50%;
+				margin: auto;
+				transform: scale(0.75); /* Thu nhỏ icon xuống 70% so với kích thước gốc */
+			}
+		}
+	}
+
+}
+
+.footer-social {
+	background: #4A267D 0% 0% no-repeat padding-box;
+}
+
+.footer-social-h1 {
+	text-align: center;
+	font: normal normal normal 50px/65px BoldenVan;
+	letter-spacing: 1.3px;
+	color: #FFFFFF;
+	margin-top: 40px;
+}
+
+.footer-social-h2 {
+	text-align: center;
+	font: normal normal normal 35px/46px Fungis-custom;
+	letter-spacing: 0px;
+	color: #FFFFFF;
+	text-transform: capitalize;
+	margin-top: 26px;
+}
+
+.footer-left-image {
+	width: 356px;
+	height: 356px;
+	position: absolute;
+	z-index: 1;
+	bottom: 101px;
+
+	@media (min-width: 1367px) {
+		width: 250px;  // Kích thước trung bình cho màn hình từ 1367px đến 1440px
+		height: 320px;
+		bottom: 75px;
+	}
+
+	@media (min-width: 1441px) {
+		width: 270px;  // Kích thước gốc cho màn hình lớn hơn
+		height: 356px;
+		bottom: 101px;
+	}
+}
+
+
+@media (max-height: 933px) and (max-width: 431px) {	
+	.site-footer {
+		&::before {
+			content: '';
+			position: absolute;
+			bottom: 0;
+			left: 0;
+			width: 50%;
+			height: 50%;
+			background: color-bg(footer);
+			z-index: -3;
+		}
+	}
+    .footer-social-h1 {
+        font-size: 28px;
+        margin-top: 3px;
+		margin-bottom: 3px;
+		padding: 0px;
+    }
+
+    .footer-social-h2 {
+        font-size: 22px;
+        margin-top: 3px;
+		margin-bottom: 3px;
+
+    }
+	.footer-social{
+		border-top: 10px solid #FFFFFF;
+	}
+    .card-footer-group {
+        flex-direction: column;
+        align-items: center;
+		margin-bottom: -20px;
+    }
+
+    .card-footer {
+        width: 260px;
+        height: 260px;
+        margin: 3px 0;
+		margin-top: 0;
+		margin-bottom: 0;
+    }
+
+    .card-footer-group .card-footer.card-footer-npc {
+        margin-bottom: 50px !important;
+    }
+
+    .footer-left-image {
+        width: 150px;
+        height: 160px;
+        bottom: -10px;
+		display: none;
+    }
+	
+    .footer-custom .footer-member {
+        margin-right: 0px;
+		font: normal normal bold 14px/35px Fungis-custom;
+    }
+	.footer-custom .footer-member .footer-member-name {
+		margin-left: 4px;
+		margin-right: 0px;
+		margin-bottom: 0px;
+		font: normal normal bold 14px / 33px Fungis-custom;
+		letter-spacing: 0px;
+		color: #FFFFFF;
+	}
+    .footer-custom .footer-right-image {
+        width: 150px;
+        height: 150px;
+        right: 2%;
+        bottom: 5%;
+		display: none;
+    }
+	.footer-loop {
+		font: normal normal normal 25px/35px BoldenVan;
+		margin: 17px 0px;
+	}
+}

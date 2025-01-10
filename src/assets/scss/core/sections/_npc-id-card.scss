@@ -1,0 +1,156 @@
+.npc-id-bg-container {
+    height: 100%;
+
+    .npc-id-bg-body {
+        display: flex; /* Changed from inline-flex to flex for better control */
+        width: 100%;
+        height: 90%;
+
+        .npc-id-bg-col {
+            margin-right: 10px;
+            width: 50%;
+            flex-direction: column; /* Ensure elements stack vertically */
+
+            .upload-image-and-choose-tag-row {
+                display: inline-flex;
+
+                .upload-input {
+                    display: none;
+                }
+
+                .upload-button {
+                    width: auto;
+                    height: 100%;
+                    display: block;
+                    background: #3B2074;
+
+                    .image-upload-text {
+                        color: white;
+                    }
+
+                    .image-upload-img {
+                        display: inline;
+                    }
+                }
+
+                .description {
+                    font-family: 'Fira Code', monospace;
+                    font-style: normal;
+                    font-variant: normal;
+                    font-weight: normal;
+                    font-size: 18px;
+                    line-height: 24px;
+                    letter-spacing: 0px;
+                    color: #B7AAFD;
+                }
+
+                .choose-color-group {
+                    margin: 0 10px;
+
+                    .color-button {
+                        padding: 0px;
+                        border-radius: 50%;
+                        height: 31px;
+                        width: 31px;
+                        margin-left: 10px
+                    }
+
+                    .first-color {
+                        background: #00FFF2;
+                    }
+
+                    .second-color {
+                        background: #B23F7D;
+                    }
+
+                    .third-color {
+                        background: #FE92E3;
+                    }
+
+                    .fourth-color {
+                        background: #AD9AFC;
+                    }
+
+                    .fifth-color {
+                        background: #886DF5;
+                    }
+                }
+            }
+
+            .npc-id-bg-component {
+                margin-top: 12px;
+
+                .npc-id-bg-input {
+                    background: #543498;
+                    background-position: 0% 0%;
+                    background-repeat: no-repeat;
+                    background-origin: padding-box;
+                    border-radius: 6px;
+                    border: none;
+                    color: white;
+                }
+
+                .npc-id-bg-input::placeholder {
+                    color: white;
+                }
+            }
+
+            .npc-id-role-group {
+                background: #351A6E;
+                border-radius: 6px;
+                padding: 11px;
+                height: 150px;
+
+                .select-role-text {
+                    margin-right: 20px;
+                    font-size: 22px;
+                    line-height: 29px;
+                }
+
+                .select-role-group {
+                    display: ruby;
+
+                    .role-image {
+                        height: 30px;
+                        vertical-align: middle;
+                        margin: 5px;
+                    }
+                }
+            }
+
+            .npc-id-bg-group {
+                display: flex;
+
+                .number-input-container {
+                    margin-right: 10px;
+                }
+            }
+
+            .npc-id-download-container {
+                text-align: right;
+                margin: 30px 15px 0 0;
+
+                .npc-id-button {
+                    background: #7945E6;
+                    border-radius: 6px;
+                    background-position: 0% 0%;
+                    background-repeat: no-repeat;
+                    background-origin: padding-box;
+                    color: white;
+                    width: 360px;
+                    font-size: 22px;
+                    line-height: 29px;
+                }
+            }
+
+
+        }
+    }
+}
+
+.npc-id-font {
+    font-family: 'Fira Code', monospace;
+    font-style: normal;
+    font-variant: normal;
+    font-weight: normal;
+}

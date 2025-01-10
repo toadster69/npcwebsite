@@ -1,0 +1,127 @@
+/* Đảm bảo không có thuộc tính CSS nào gây ảnh hưởng đến header */
+.lore {
+  position: relative;
+  overflow: hidden;
+  width: 100%; /* Chiều rộng toàn màn hình */
+  background: #C286D3 no-repeat padding-box; /* Nền và kiểu nền */
+  opacity: 1; /* Độ mờ */
+}
+
+.lore-content {
+  display: flex;
+  align-items: center; /* Căn giữa theo chiều dọc */
+  justify-content: space-between; /* Tạo khoảng cách giữa các phần tử */
+  padding-top: 25px;
+}
+
+.lore-text-container {
+  flex: 0 0 100%; /* Chiếm 60% chiều rộng, không co giãn */
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Căn giữa text theo chiều dọc */
+  padding-top: 20px;
+  padding-bottom: 0px;
+  padding-left: 25vw; /* Padding bên trái 10% viewport width */
+  padding-right: 25vw;
+}
+
+.lore-title {
+  font-family: 'BoldenVan', sans-serif;
+  text-align: center; /* Căn giữa tiêu đề */
+  font-size: 50px;
+  line-height: 1.2;
+  font-weight: 900;
+  color: #F5F5F5;
+  text-transform: capitalize;
+  letter-spacing: 3px;
+}
+.lore-title-2 {
+  font-family: 'BoldenVan', sans-serif;
+  text-align: center; /* Căn giữa tiêu đề */
+  font-size: 30px;
+  line-height: 1.2;
+  font-weight: 900;
+  color: #F5F5F5;
+  text-transform: capitalize;
+  letter-spacing: 3px;
+}
+
+.lore-text {
+  width: 100%;
+  text-align: justify; /* Căn trái văn bản */
+  font: normal normal normal 25px/46px Fungis-custom;
+  letter-spacing: 0px;
+  color: #FFFFFF;
+  padding-bottom: 0px;
+}
+
+.lore-gif {
+  flex: 0 0 34%; /* Chiếm 34% chiều rộng, không co giãn */
+  display: flex;
+  justify-content: left; /* Căn giữa GIF theo chiều ngang */
+  padding-top: 0px;
+  margin-top: -20px;
+}
+
+.lore-padding-top {
+  padding-top: 0px;
+  background-color: #FFFFFF;
+}
+
+@media (max-width: 1440px) and (min-width: 1367px) {
+  .lore {
+    background-size: cover; /* Đảm bảo nền bao phủ toàn bộ màn hình */
+  }
+
+  .lore-text-container {
+    padding-left: 20vw; /* Giảm padding để phù hợp với độ phân giải nhỏ hơn */
+    padding-right: 20vw;
+  }
+
+  .lore-title {
+    font-size: 50px; /* Giảm kích thước font */
+  }
+
+  .lore-text {
+    font-size: 22px; /* Giảm kích thước font */
+    line-height: 40px; /* Điều chỉnh line-height */
+  }
+
+  .lore-gif {
+    flex: 0 0 30%; /* Giảm kích thước GIF để phù hợp với màn hình nhỏ hơn */
+  }
+}
+
+@media (max-width: 1366px) {
+  .lore-text-container {
+    padding-left: 7vw; /* Giảm padding hơn nữa cho màn hình nhỏ */
+    padding-right: 7vw;
+    margin-top: -86px;
+  }
+  .lore-padding-top{
+    display: none;
+  }
+  .lore-title {
+    font-size: 45px; /* Giảm kích thước font hơn nữa */
+    letter-spacing: 3px;
+  }
+
+  .lore-text {
+    font-size: 20px; /* Giảm kích thước font */
+    line-height: 36px; /* Điều chỉnh line-height */
+  }
+
+  .lore-gif {
+    flex: 0 0 28%; /* Giảm kích thước GIF hơn nữa */
+  }
+}
+@media (max-width: 431px) and (min-width: 933px) {
+  .lore-title{
+    font-family: 'BoldenVan', sans-serif;
+    text-align: center;
+    font-size: 30px;
+    line-height: 2.0;
+    color: #F5F5F5;
+    text-transform: capitalize;
+  }
+}

@@ -1,0 +1,252 @@
+/* Đảm bảo không có thuộc tính CSS nào gây ảnh hưởng đến header */
+.howto {
+  position: relative;
+  overflow: hidden;
+  width: 100%; /* Chiều rộng toàn màn hình */
+  background: #C286D3 no-repeat padding-box; /* Nền và kiểu nền */
+  opacity: 1; /* Độ mờ */
+}
+
+.howto-content {
+  display: flex;
+  align-items: center; /* Căn giữa theo chiều dọc */
+  justify-content: space-between; /* Tạo khoảng cách giữa các phần tử */
+  padding-top: 25px;
+}
+
+.howto-text-container {
+  flex: 0 0 90%; /* Chiếm 60% chiều rộng, không co giãn */
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Căn giữa text theo chiều dọc */
+  padding-top: 20px;
+  padding-bottom: 40px;
+  padding-right: 10vw;
+  padding-left: 10vw; /* Padding bên trái 10% viewport width */
+}
+
+.howto-title {
+  font-family: 'BoldenVan', sans-serif;
+  text-align: center; /* Căn giữa tiêu đề */
+  font-size: 60px;
+  line-height: 1.2;
+  font-weight: 900;
+  letter-spacing: 1.3px ;
+  color: #F5F5F5;
+  text-transform: capitalize;
+}
+
+.howto-text {
+  text-align: center; /* Căn trái văn bản */
+  font: normal normal normal 25px/46px FUNGIS;
+  letter-spacing: 0px;
+  color: #FFFFFF;
+}
+
+
+.howto-padding-top {
+  padding-top: 0px;
+  background-color: #FFFFFF;
+}
+
+.howto-button {
+  width: 100%;
+  margin-top: 10px;
+  background: #A5C0F7 0% 0% no-repeat padding-box;
+  box-shadow: 0px 3px 15px #00000096;
+  border: 6px solid #FFFFFF;
+  border-radius: 20px;
+  text-align: center;
+  font: normal normal normal 50px/65px BoldenVan;
+  letter-spacing: 1.3px;
+  color: #FFFFFF;
+  text-transform: uppercase;
+  padding: 10px;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.howto-paragraph {
+  width: 77%;
+  margin-top: 10px;
+  background: #8D6DB7 0% 0% no-repeat padding-box;
+  box-shadow: 0px 3px 15px #00000096;
+  border: 6px solid #FFFFFF;
+  border-radius: 20px;
+  text-align: center;
+  font-family: Fungis-custom;
+  font-size: 20px;
+  line-height: 30px;
+  letter-spacing: 1.3px;
+  color: #FFFFFF;
+  padding: 10px;
+  padding-left: 30px;
+  padding-bottom: 5px;
+  margin-bottom: 5px;
+  cursor: pointer;
+}
+
+.howto-paragraph-title {
+  font-family: BoldenVan, sans-serif;
+  font-size: 32px; /* Hoặc kích thước khác nếu cần */
+  font-weight: bold;
+  color: #FFFFFF; /* Đảm bảo màu sắc phù hợp với nền */
+  margin-bottom: 0px; /* Khoảng cách giữa tiêu đề và nội dung */
+  margin-top: 0px;
+  letter-spacing: 1.3px;
+}
+
+.howto-button-container {
+  display: flex;
+  justify-content: center; /* Căn giữa theo chiều ngang */
+  padding-top: 20px; /* Điều chỉnh khoảng cách từ phần tử trên */
+}
+
+.howto-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Căn giữa theo chiều dọc */
+  justify-content: center; /* Căn giữa theo chiều ngang */
+  padding-top: 25px;
+}
+
+.howto-text-container {
+  flex: 0 0 100%; /* Chiếm toàn bộ chiều rộng */
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Căn giữa text theo chiều dọc */
+  align-items: center; /* Căn giữa theo chiều ngang */
+  padding-top: 20px;
+  padding-bottom: 40px;
+  padding-right: 10vw;
+  padding-left: 10vw; /* Padding bên trái 10% viewport width */
+}
+
+.howto-paragraph {
+  width: 67%; /* Chiếm toàn bộ chiều rộng */
+  margin-top: 10px;
+  background: #8D6DB7 0% 0% no-repeat padding-box;
+  box-shadow: 0px 3px 15px #00000096;
+  border: 6px solid #FFFFFF;
+  border-radius: 20px;
+  text-align: center;
+  font-family: Fungis-custom;
+  font-size: 20px;
+  line-height: 30px;
+  letter-spacing: 1.3px;
+  color: #FFFFFF;
+  padding: 10px;
+  margin-bottom: 5px;
+}
+
+
+.howto-image {
+  z-index: 2; /* Đảm bảo ảnh nằm trên các phần tử khác */
+  position: absolute !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.howto-image-left {
+  bottom: 0;
+  left: 0;
+  transform-origin: top left; /* Đặt điểm gốc của scale là góc trên bên trái */
+  max-width: 500px;
+}
+
+.howto-image-right {
+  bottom: 0px;
+  right: 0px;
+  padding: 0px;
+  transform-origin: top right; /* Đặt điểm gốc của scale là góc trên bên trái */
+  max-width: 350px;
+}
+
+.howto-maskImage {
+  top: 240px;
+  right: 200px;
+  transform-origin: top right; /* Đặt điểm gốc của scale là góc trên bên trái */
+  max-width: 270px;
+}
+
+@media (max-width: 431px) and (max-height: 933px) {
+  .howto-image-left {
+    bottom: 0;
+    left: 0;
+    transform-origin: top left; /* Đặt điểm gốc của scale là góc trên bên trái */
+    max-width: 150px;
+  }
+  .howto-padding-top{
+    display: none;
+  }
+  .howto-image-right {
+    bottom: 0px;
+    right: 0px;
+    padding: 0px;
+    transform-origin: top right; /* Đặt điểm gốc của scale là góc trên bên trái */
+    max-width: 130px;
+  }
+  
+  .howto-maskImage {
+    display: none;
+    top: 400px;
+    right: 0px;
+    transform-origin: top right; /* Đặt điểm gốc của scale là góc trên bên trái */
+    max-width: 150px;
+  }
+  .howto-text-container {
+    margin-top: -87px;
+    padding-right: 7vw;
+    padding-left: 7vw;
+    padding-bottom: 15vh;
+    width: 112%;
+  }
+  .howto-paragraph-title{
+    font-family: BoldenVan, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: #FFFFFF;
+    margin-bottom: 0px;
+    margin-top: 0px;
+    letter-spacing: 1.5px;
+  }
+  .howto-title {
+    font-family: 'BoldenVan', sans-serif;
+    font-size: 30px;
+    line-height: 1.2;
+    letter-spacing: 2.0px;
+    padding: 0;
+    padding-top: 25px;
+    padding-bottom: 10px;
+    margin: 0;
+}
+
+  .howto-paragraph{
+      width: 84%;
+  }
+}
+
+/* Responsive cho iPad */
+@media  (min-width: 768px) and (max-height: 1024px) {
+  .howto-image-left {
+    bottom: 0;
+    left: 0;
+    transform-origin: top left; /* Đặt điểm gốc của scale là góc trên bên trái */
+    max-width: 300px;
+  }
+  
+  .howto-image-right {
+    bottom: 0px;
+    right: 0px;
+    padding: 0px;
+    transform-origin: top right; /* Đặt điểm gốc của scale là góc trên bên trái */
+    max-width: 200px;
+  }
+  
+  .howto-maskImage {
+    top: 300px;
+    right: 40px;
+    transform-origin: top right; /* Đặt điểm gốc của scale là góc trên bên trái */
+    max-width: 200px;
+  }
+}

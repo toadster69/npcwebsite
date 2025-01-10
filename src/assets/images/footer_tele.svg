@@ -1,0 +1,15 @@
+<svg id="footer_tele" xmlns="http://www.w3.org/2000/svg" width="51" height="51" viewBox="0 0 51 51">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #4a267d;
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+    </style>
+  </defs>
+  <circle id="Ellipse_11" data-name="Ellipse 11" class="cls-1" cx="25.5" cy="25.5" r="25.5"/>
+  <path id="FontAwsome_telegram-plane_" data-name="FontAwsome (telegram-plane)" class="cls-2" d="M30.609,66.742l-4.63,21.834c-.349,1.541-1.26,1.925-2.555,1.2l-7.054-5.2-3.4,3.274a1.772,1.772,0,0,1-1.418.692l.507-7.184L25.13,69.543c.568-.507-.123-.788-.884-.281L8.083,79.44,1.125,77.262c-1.514-.473-1.541-1.514.315-2.24L28.657,64.536C29.918,64.064,31.02,64.817,30.609,66.742Z" transform="translate(10.144 -51.764)"/>
+</svg>

@@ -1,0 +1,191 @@
+.hidden {
+  display: none;
+}
+.music-widget {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 100;
+  width: 300px;
+  margin-right: 30px;
+  background-color: #ffff;
+  border: 3px solid #C286D3; /* Thêm viền với màu #C286D3 */
+  border-radius: 20px;
+  // overflow: hidden; /* Để đảm bảo title bar bo góc khớp với widget */
+}
+.music-widget.no-border {
+  border: 0px;
+}
+.close-button {
+  background: none;
+  border: none;
+  color: #ffffff; /* Màu trắng cho chữ X */
+  font-size: 24px; /* Kích thước của chữ X */
+  font-weight: bold;
+  position: absolute;
+  right: 10px;
+  top: 5px;
+  cursor: pointer;
+  line-height: 1; /* Điều chỉnh chiều cao của chữ X */
+}
+.music-widget-title-bar {
+  background-color: #C286D3; /* Màu nền cho title bar */
+  color: #fff; /* Màu chữ */
+  padding: 10px;
+  padding-left: 15px;
+  text-align: left;
+  font: normal normal bold 15px/25px SegoeUI-custom;
+  border-top-left-radius: 15px; /* Bo góc cho title bar */
+  border-top-right-radius: 15px;
+}
+
+.music-widget ul:not(:last-child),
+.music-widget ol:not(:last-child) {
+  margin-bottom: -20px;
+}
+.control-buttons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+//   background-color: #ffff;
+  background: none;
+  padding: 0px 40px;
+}
+
+.control-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  width: 35px;
+  height: 50px;
+}
+.rhap_progress-container{
+    display: flex;
+    align-items: center;
+    height: 20px;
+    flex: 1 0 auto;
+    align-self: center;
+    margin: 0 calc(10px + 1%);
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+    // background-color: #94adde;
+}
+.rhap_progress-indicator{
+    box-sizing: border-box;
+    position: absolute;
+    z-index: 3;
+    width: 20px;
+    height: 20px;
+    margin-left: -10px;
+    top: -8px;
+    background: #94adde;
+    border-radius: 50px;
+    box-shadow: rgba(134, 134, 134, 0.5) 0 0 5px;
+}
+.rhap_progress-filled{
+    height: 100%;
+    position: absolute;
+    z-index: 2;
+    background-color: #94adde;
+    border-radius: 2px;
+}
+.control-button img {
+  width: 100%;
+  height: auto;
+}
+
+.rhap_volume-controls {
+  margin-top: 0px;
+  padding: 0px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.rhap_progress-section{
+  display: flex;
+  flex: 0 1 auto;
+  align-items: center;
+  padding-bottom: 0;
+  margin-top: 0px;
+  height: 50px;
+  padding-left: 17px;
+  padding-right: 17px;
+}
+.rhap_container {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+    font-family: inherit;
+    width: 100%;
+    padding: 10px 15px;
+    background:none;
+    box-shadow: 0 0 0px 0 rgba(0, 0, 0, 0.2);
+    height: 13vh;
+}
+
+  
+.song-list {
+    list-style-type: none;
+    padding: 0;
+    margin: 0px 0;
+    background-color: #fff;
+    border-radius: 20px;
+}
+.song-list .active {
+    color: #000000; /* Màu sắc cho bài hát đang phát */
+    font-weight: bold; /* Tùy chọn: làm nổi bật bằng cách in đậm */
+    font: normal normal normal 15px/25px SegoeUI-custom;
+    margin: 0px 15px 4px;
+  }
+
+.song-list li {
+    cursor: pointer;
+    padding: 0px 0; /* Giảm khoảng cách trên và dưới */
+    color: #818181; /* Màu sắc mặc định cho bài hát không phát */
+    font: normal normal normal 15px/25px SegoeUI-custom;
+    margin: 0px 15px 4px;
+}
+
+  
+.audio-player-container.hidden {
+    display: none;
+}
+
+.toggle-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 50px;
+    height: 50px;
+    margin-right: -50px;
+}
+  
+  .toggle-button img {
+    width: 100%;
+    height: auto;
+}
+
+.rhap_play-pause-button {
+    font-size: 40px;
+    width: 40px;
+    height: 40px;
+    display: none;
+}
+
+.rhap_additional-controls {
+    display: none;
+    flex: 1 0 auto;
+    align-items: center;
+}
+.rhap_controls-section {
+  display: flex;
+  flex: 0 1 auto; /* Điều chỉnh flex để khung vừa khớp với nội dung */
+  justify-content: space-between; /* Căn chỉnh các phần tử con với khoảng cách đều nhau */
+  align-items: center; /* Căn giữa theo chiều dọc */
+}

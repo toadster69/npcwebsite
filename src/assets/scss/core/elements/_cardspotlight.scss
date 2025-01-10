@@ -1,0 +1,43 @@
+.card {
+    background-color: #F8F8F8;
+    background-position: 0% 0%;
+    background-repeat: no-repeat;
+    background-origin: padding-box;
+    border-radius: 9px;
+    opacity: 1;
+    width: 356px;
+    height: 433px;
+    overflow: hidden;
+
+    .info-group-container {
+        display: flex;
+        padding-bottom: 7px !important;
+
+    }
+
+    .description {
+        font-size: 18px;
+        line-height: 22px;
+        opacity: 0.74;
+        padding: 0 19px;
+    }
+
+    .card-item {
+        padding: 19px;
+    }
+}
+
+.text-style {
+    font-style: normal;
+    font-variant: normal;
+    font-weight: bold;
+    font-family: 'Calibri';
+    letter-spacing: 0px;
+    color: #000000;
+}
+
+.twitter-thread-container{  
+    .twitter-tweet-rendered{
+        margin: 0px !important;
+    }
+  }

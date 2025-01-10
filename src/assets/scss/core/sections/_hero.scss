@@ -1,0 +1,59 @@
+.hero {
+    background-color: #FFFFFF; /* Nền màu trắng */
+    margin: 0; /* Loại bỏ khoảng cách trên và dưới */
+    padding: 0; /* Loại bỏ padding nếu có */
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    height: auto;
+}
+.hero-inner {
+    padding-top: 0;
+    padding-bottom: 0;
+}
+.hero-figure {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%; /* Tạo tỷ lệ khung hình 16:9 */
+    overflow: hidden;
+    padding: 0;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  
+  .hero-figure video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Đảm bảo video bao phủ toàn bộ khung mà không bị biến dạng */
+  }
+  
+@media (max-width: 431px) and (max-height: 933px) {
+    .hero-figure {
+      padding-bottom: 56.25%; /* Giữ lại tỷ lệ 16:9 để tránh làm mất tỷ lệ khung */
+      width: 100%;
+      height: auto; /* Đảm bảo khung hình tự động điều chỉnh chiều cao */
+    }
+    .hero-inner {
+      padding: 0;
+      margin: 0; /* Loại bỏ margin */
+
+      // padding-top: 0;
+      // padding-bottom: 0;
+      // padding-left: 0;
+      // padding-right: 0;
+  }
+    .hero-figure video {
+      position: absolute;
+      top: 0;
+      left: 0;
+      padding: 0;
+      margin-top: 8px;
+      width: 100%;
+      height: 100%;
+      margin-left: 0;
+      object-fit: cover; /* Đảm bảo video hiển thị đầy đủ mà không bị cắt */
+    }
+  }

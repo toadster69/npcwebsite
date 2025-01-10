@@ -1,0 +1,198 @@
+.pfp-decoration-container {
+    height: 100%;
+    // position: relative;
+    
+    .pfp-button {
+        background: #C286D3;
+        border-radius: 6px;
+        background-position: 0% 0%;
+        background-repeat: no-repeat;
+        background-origin: padding-box;
+        color: white;
+        width: 360px;
+    }
+
+    .upload-clear-button-group {
+        display: flex;
+        margin-top: 10px;
+
+        .upload-button {
+            margin-right: 10px;
+        }
+    }
+
+    .pfp-decoration-body {
+        display: inline-flex;
+        width: 100%;
+        height: 90%;
+
+        .option-col {
+            width: 20%;
+
+            .option-type {
+                background: #C286D3;
+                background-position: 0% 0%;
+                background-repeat: no-repeat;
+                background-origin: padding-box;
+                border-radius: 6px;
+                font-size: 22px;
+                line-height: 29px;
+                font-family: 'Fira Code', monospace;
+                font-style: normal;
+                font-variant: normal;
+                font-weight: normal;
+                letter-spacing: 0px;
+                color: #FFFFFF;
+
+                >span {
+                    width: 100%;
+                }
+            }
+
+            .active {
+                background: #A5C0F7;
+            }
+
+            .option-type:not(:last-child) {
+                margin-bottom: 10px;
+            }
+        }
+
+        .options-list-type {
+            display: grid;
+            height: 60%;
+        }
+
+        .options-list {
+            margin: 0 20px;
+            overflow-x: hidden;
+            width: 40%;
+            height: 95%;
+        }
+
+        .options-list::-webkit-scrollbar-track {
+            -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+            background-color: #F5F5F5;
+        }
+
+        .options-list::-webkit-scrollbar {
+            width: 5px;
+            background-color: #F5F5F5;
+        }
+
+        .options-list::-webkit-scrollbar-thumb {
+            background-color: #C286D3;
+            border: 2px solid #C286D3;
+        }
+
+        .upload-image {
+            width: 36%;
+
+            .upload-input {
+                display: none;
+            }
+        }
+    }
+
+    .download-pfp-button-container {
+        float: right;
+    }
+}
+
+.image-grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 100%;
+
+    .image-grid-item {
+        padding: 10px;
+        margin: 5px;
+        width: 120px;
+        height: 120px;
+        border: 3px solid #C286D3;
+        border-radius: 12px;
+
+        >img {
+            height: 100%;
+        }
+    }
+}
+
+.layer-panel {
+    position: absolute;
+    top: 0;          /* Đặt Layer Panel ở cạnh trên của .create-meme-tab */
+    right: -310px;   /* Di chuyển Layer Panel ra ngoài .create-meme-tab và cách 10px */
+    margin-left: 10px; /* Khoảng cách 10px từ .create-meme-tab */
+    background: #f5f5f5;
+    border: 3px solid #c286d3;
+    border-radius: 12px;
+    padding: 15px;
+    width: 300px;
+    height: 400px;
+    overflow-y: auto;
+  
+    h3 {
+        font-family: 'Fira Code', monospace;
+        font-size: 22px;
+        color: #ffffff;
+        background-color: #c286d3;
+        padding: 10px;
+        border-radius: 6px;
+        text-align: center;
+        margin-top: 5px;
+        margin-bottom: 15px;
+    }
+  
+    ul {
+        list-style-type: none;
+        padding: 0;
+  
+        li {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #ffffff;
+            border-radius: 8px;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 2px solid #c286d3;
+  
+            span {
+                font-family: 'Fira Code', monospace;
+                color: #333;
+            }
+  
+            button {
+                background: #c286d3;
+                color: #ffffff;
+                border: none;
+                border-radius: 4px;
+                padding: 5px 10px;
+                cursor: pointer;
+                font-family: 'Fira Code', monospace;
+  
+                &:hover {
+                    background: #a5c0f7;
+                }
+  
+                &:not(:last-child) {
+                    margin-right: 5px;
+                }
+            }
+        }
+    }
+  
+    /* Custom scrollbar for layer panel */
+    &::-webkit-scrollbar {
+        width: 8px;
+    }
+  
+    &::-webkit-scrollbar-track {
+        background: #f5f5f5;
+    }
+  
+    &::-webkit-scrollbar-thumb {
+        background: #c286d3;
+        border-radius: 10px;
+    }
+}

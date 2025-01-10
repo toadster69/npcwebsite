@@ -1,0 +1,59 @@
+/* Đảm bảo không có thuộc tính CSS nào gây ảnh hưởng đến header */
+.hall {
+  position: relative;
+  overflow: hidden;
+  background: #C286D3 no-repeat padding-box; /* Nền và kiểu nền */
+  opacity: 1; /* Độ mờ */
+  min-height: 100vh;         // Ensures it takes at least the full height of the viewport
+  width: 100vw;              // Ensures it takes the full width of the viewport
+  margin: 0;                 // Remove any default margins
+  padding: 0;                // Remove any default padding if needed
+  overflow: hidden; 
+           // Prevents any overflow issues
+  .hall-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding-top: 70px;
+    padding-bottom: 70px;
+    
+  }
+
+  .hall-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); // 5 images per row
+    gap: 20px; // Space between the images
+    border-radius: 15px;
+  }
+
+  .gif-container {
+    background: #8D6DB7 0% 0% no-repeat padding-box;
+    border: 4px solid white;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px; // Adjust size as needed
+    height: 200px;
+    border-radius: 15px;
+  }
+
+  .gif-item {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain; // Ensure the GIF fits within the frame
+  }
+}
+
+
+@media (max-width: 431px) and (min-width: 933px) {
+  .hall-title{
+    font-family: 'BoldenVan', sans-serif;
+    text-align: center;
+    font-size: 30px;
+    line-height: 2.0;
+    color: #F5F5F5;
+    text-transform: capitalize;
+  }
+}

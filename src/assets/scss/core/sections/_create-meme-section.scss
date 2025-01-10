@@ -1,0 +1,139 @@
+.create-meme-tab {
+    height: 500px;
+    position: relative;
+    // padding: 100px
+}
+
+.tabs {
+    max-width: 100%;
+    margin: 20px;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.tab-list {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    background: none;
+    max-width: 60%;
+}
+
+.tab-list li {
+    flex: 1;
+    padding: 10px;
+    cursor: pointer;
+    text-align: center;
+    margin: 20px 20px 0 0;
+    color: #FFFFFF;
+    background: #0000004A;
+    border: 3px solid #A263E6;
+    border-radius: 8px;
+    font-family: 'Fira Code', monospace;
+    font-style: normal;
+    font-variant: normal;
+    font-weight: normal;
+    min-width: 200px;
+    height: 50px;
+}
+
+.tab-list li:hover {
+    background: #7945E6;
+    opacity: 0.74;
+}
+
+.tab-list li.active {
+    background: #8D6DB7;
+    border: 3px solid #A263E6;
+    border-radius: 8px;
+    opacity: 1;
+    font-family: 'Fira Code', monospace;
+    font-style: normal;
+    font-variant: normal;
+    font-weight: normal;
+}
+
+.tab-content {
+    padding: 20px;
+    box-shadow: 0px 3px 6px #00000063;
+    border-radius: 26px;
+    background: #8D6DB7;
+    background-position: 0% 0%;
+    background-repeat: no-repeat;
+    background-origin: padding-box;
+}
+
+.upload-container {
+    justify-content: center;
+    align-items: center;
+    background-color: #C286D3;
+    border-radius: 13px;
+    width: 100%;
+    height: 100%;
+}
+
+.upload-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    position: relative;
+    height: 100%;
+}
+
+.upload-icon {
+    font-size: 50px;
+    margin-bottom: 20px;
+    width: 64px;
+    height: 64px;
+    // background: url(./../../../images/image.png);
+}
+
+.uploaded-image {
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+}
+
+.canvas-default {
+    background-color: #C286D3;
+    width: 360px;
+    height: 360px;
+}
+
+.canvas-npc-id-bg{
+    background-color: none;
+    width: 500px;
+    height: 360px;
+}
+
+.only-desktop-message {
+    display: block;
+    text-align: center;
+    padding: 20px;
+    font: normal normal normal 29px/40px Fungis-custom;
+    letter-spacing: 1.3px;
+    color: #4A267D;
+    margin-top: 25vh;
+}
+.meme-maker-button {
+    width: 60%;
+    margin-top: 10px;
+    background: #A5C0F7 0% 0% no-repeat padding-box;
+    box-shadow: 0px 3px 15px #00000096;
+    border: 6px solid #FFFFFF;
+    border-radius: 20px;
+    text-align: center;
+    font: normal normal normal 35px/55px BoldenVan;
+    letter-spacing: 1.3px;
+    color: #FFFFFF;
+    text-transform: uppercase;
+    padding: 10px;
+    justify-content: center;
+    cursor: pointer;
+  }
+@media (max-width: 431px) and (min-width: 933px) {
+
+  }

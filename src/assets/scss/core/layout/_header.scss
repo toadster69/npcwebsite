@@ -1,0 +1,207 @@
+.site-header {
+	position: absolute !important;
+	top: 0;
+	width: 100%;
+	z-index: 99 !important;
+	background: color-bg(header);
+	background: #8D6DB7 0% 0% no-repeat padding-box;
+
+	+.site-content {
+
+		.section:first-of-type {
+			padding-top: $header-height__mobile;
+		}
+	}
+
+	.brand {
+		margin-right: $header-nav--padding-h;
+	}
+}
+
+.header-logo {
+	width: 60px;
+  }
+.site-header-inner {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	height: $header-height__mobile;
+	text-align: left;
+	font-family: normal normal bold 26px/29px Orion Esperanto Dika;
+	letter-spacing: 0px;
+	color: #FFFFFF;
+	opacity: 1;
+
+	.npc-world-span {
+		color: #836EF9;
+		opacity: 1;
+		background-position: 0% 0%;
+		background-repeat: no-repeat;
+
+	}
+}
+
+.site-header-icon {
+	display: flex;
+	margin-left: 40px;
+
+	.header-icon {
+		width: 64px;
+		height: 32px;
+	}
+}
+
+.header-nav {
+	flex-grow: 1;
+	align-items: center; // Đảm bảo các mục được căn giữa theo chiều dọc
+	align-items: center;
+	justify-content: space-between;
+	  
+	  &.is-active {
+		visibility: visible;
+		opacity: 1;
+	  }
+
+	.header-nav-inner {
+		display: flex;
+		flex-grow: 1;
+	}
+	a {
+		@media (max-width: 1024px) {
+			padding: 15px 0;
+			width: 100%;
+			text-align: center;
+		}
+	}
+
+	ul {
+		display: flex;
+		align-items: center;
+		flex-grow: 1;
+		white-space: nowrap;
+		margin-bottom: 0;
+		justify-content: space-between;
+
+		&:first-of-type {
+			flex-wrap: nowrap;
+		}
+	}
+
+	li {
+		margin: 0; // Loại bỏ margin để tránh lệch
+		+.header-button {
+			margin-left: $header-nav--padding-h;
+		}
+	}
+
+	a:not(.button) {
+		display: block;
+		@include anchor-aspect(header);
+		@include font-weight(header-link);
+		text-transform: $link-header--transform;
+		padding: 0 $header-nav--padding-h;
+
+		.invert-color & {
+			@include anchor-aspect(header, inverse);
+		}
+	}
+
+	a.button {
+		margin-left: $header-nav--padding-h;
+	}
+
+	a.is-active {
+		opacity: 1;
+		color: #A5C0F7 !important;
+	}
+}
+
+.header-nav-center:first-of-type {
+	flex-grow: 1;
+	justify-content: flex-end;
+}
+
+.header-nav-right {
+	justify-content: flex-end;
+	text-align: left;
+	font-style: normal;
+	font-variant: normal;
+	font-weight: normal;
+	font-size: 23px;
+	line-height: 39px;
+	font-family: 'BoldenVan', sans-serif;
+	letter-spacing: 0px;
+	opacity: 1;
+
+	a:not(.button) {
+		color: #FFFFFF;
+	}
+
+	+.header-nav-right {
+		flex-grow: 0;
+	}
+}
+
+.header-nav-toggle {
+	display: none;
+	font-size: 24px;
+	color: #ffffff;
+	background: none;
+	border: none;
+	cursor: pointer;
+  
+	// @media (max-width: 1024px) { // Áp dụng cho iPad và nhỏ hơn
+	//   display: block;
+	// }
+  }
+
+@media (max-height:933px) and ( max-width: 431px) {
+	.header-logo{
+		width: 40px;
+	}
+	.site-header-inner{
+		height: 50px;
+	}
+	.header-nav-toggle {
+		display: block;
+		position: fixed;
+		top: 17px; /* Đặt cách mép trên màn hình 10px */
+		right: 20px;
+		color: #FFFFFF;
+		background-color: transparent;
+	}
+
+	.header-nav {
+		position: absolute;
+		top: $header-height__mobile;
+		left: 0;
+		width: 100%;
+		flex-direction: column;
+		align-items: center;
+		background-color: #8D6DB7;
+		visibility: hidden; // Ẩn navigation mặc định
+		opacity: 0;
+		transition: visibility 0.3s, opacity 0.3s ease-in-out;
+		top: 49px;
+	}
+
+	.header-nav.active {
+		visibility: visible;
+		opacity: 1;
+	}
+
+	.header-nav ul {
+		display: flex;
+		flex-direction: column;
+		width: 100%;
+	}
+	.header-icon{
+		display: none;
+	}
+	.header-nav a {
+		padding: 10px 0;
+		width: 100%;
+		text-align: center;
+	}
+}
+

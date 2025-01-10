@@ -1,0 +1,38 @@
+<svg id="role-mon2" xmlns="http://www.w3.org/2000/svg" width="172" height="53" viewBox="0 0 172 53">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #886df5;
+      }
+
+      .cls-2 {
+        fill: #fff;
+        font-size: 29px;
+        font-family: SegoeUI, Segoe UI;
+      }
+
+      .cls-3, .cls-5 {
+        fill: none;
+      }
+
+      .cls-3 {
+        stroke: #6b5986;
+        stroke-width: 2px;
+      }
+
+      .cls-4 {
+        stroke: none;
+      }
+    </style>
+  </defs>
+  <path id="Path_40" data-name="Path 40" class="cls-1" d="M129.592,761.995A15.488,15.488,0,1,1,114.1,746.507a15.488,15.488,0,0,1,15.488,15.488" transform="translate(-87.066 -735.353)"/>
+  <text id="mon2" class="cls-2" transform="translate(84.386 36.447)"><tspan x="0" y="0">mon2</tspan></text>
+  <g id="Rectangle_271" data-name="Rectangle 271" class="cls-3">
+    <rect class="cls-4" width="172" height="53" rx="7"/>
+    <rect class="cls-5" x="1" y="1" width="170" height="51" rx="6"/>
+  </g>
+  <g id="Group_495" data-name="Group 495" transform="translate(50 9.671)">
+    <path id="FontAwsome_star_" data-name="FontAwsome (star)" class="cls-1" d="M28.149.558,26.058,4.8l-4.68.682a1.026,1.026,0,0,0-.567,1.749l3.386,3.3-.8,4.661a1.025,1.025,0,0,0,1.486,1.08l4.187-2.2,4.187,2.2a1.025,1.025,0,0,0,1.486-1.08l-.8-4.661,3.386-3.3a1.026,1.026,0,0,0-.567-1.749L32.08,4.8,29.988.558A1.026,1.026,0,0,0,28.149.558Z" transform="translate(-7.869 0.013)"/>
+    <path id="FontAwsome_star_2" data-name="FontAwsome (star)" class="cls-1" d="M28.149.558,26.058,4.8l-4.68.682a1.026,1.026,0,0,0-.567,1.749l3.386,3.3-.8,4.661a1.025,1.025,0,0,0,1.486,1.08l4.187-2.2,4.187,2.2a1.025,1.025,0,0,0,1.486-1.08l-.8-4.661,3.386-3.3a1.026,1.026,0,0,0-.567-1.749L32.08,4.8,29.988.558A1.026,1.026,0,0,0,28.149.558Z" transform="translate(-20.5 13.162)"/>
+  </g>
+</svg>

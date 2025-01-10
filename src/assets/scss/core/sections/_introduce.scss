@@ -1,0 +1,118 @@
+/* CSS cho toàn bộ view */
+.introduce {
+	position: relative;
+	overflow: hidden;
+	width: 100%; /* Chiều rộng toàn màn hình */
+	background: #C286D3 0% 0% no-repeat padding-box; /* Nền và kiểu nền */
+	opacity: 1; /* Độ mờ */
+  }
+  
+  .introduce-content {
+	display: flex;
+	align-items: center; /* Căn giữa theo chiều dọc */
+	justify-content: space-between; /* Tạo khoảng cách giữa các phần tử */
+	padding-top: 10px;
+  }
+  
+  .introduce-text-container {
+	flex: 0 0 60%; /* Chiếm 60% chiều rộng, không co giãn */
+	display: flex;
+	flex-direction: column;
+	justify-content: center; /* Căn giữa text theo chiều dọc */
+	padding-top: 20px; /* Padding trên */
+	padding-bottom: 40px; /* Padding dưới */
+	padding-right: 60px; /* Padding phải */
+  }
+  
+  .introduce-title {
+	font-family: 'BoldenVan', sans-serif; /* Font chữ */
+	text-align: left;
+	font-size: 60px;
+	line-height: 1.2;
+	font-weight: 900;
+	color: #F5F5F5;
+	text-transform: capitalize;
+	letter-spacing: 0cm;
+  }
+.introduce-text {
+	text-align: left;
+	font: normal normal normal 25px/46px FUNGIS;
+	letter-spacing: 0px;
+	color: #FFFFFF;
+	opacity: 1;
+	h1 {
+		font: normal normal normal 35px/46px FUNGIS;
+		line-height: 1.1;
+	}
+}
+.introduce-gif {
+	flex: 0 0 34%; /* Chiếm 50% chiều rộng, không co giãn */
+	display: flex;
+	justify-content: center; /* Căn giữa GIF theo chiều ngang */
+  }
+  
+  .introduce.section {
+	background: #C286D3 0% 0% no-repeat padding-box; /* Nền màu và kiểu nền */
+	opacity: 1; /* Độ mờ */
+  }
+  
+  .introduce-padding-top {
+	padding-top: 20px;/* Thay đổi giá trị này để điều chỉnh độ cao của khoảng trắng */
+	background-color: #FFFFFF; /* Màu nền trắng cho khoảng padding */
+  }
+  
+  /* Media query cho màn hình nhỏ */
+  @media (max-width: 431px) and (max-height: 933px) {
+	.introduce-padding-top {
+		padding-top: 10px; /* Thay đổi giá trị này để điều chỉnh độ cao của khoảng trắng */
+		background-color: #FFFFFF; /* Màu nền trắng cho khoảng padding */
+	  }
+	.introduce {
+	  display: flex;
+	  flex-direction: column; /* Sắp xếp các phần tử theo chiều dọc */
+	  align-items: center; /* Căn giữa các phần tử theo chiều ngang */
+	  justify-content: center; /* Căn giữa các phần tử theo chiều dọc */
+	  text-align: center; /* Căn giữa nội dung bên trong */
+	  overflow: visible;
+	}
+  
+	.introduce-content {
+	  flex-direction: column; /* Sắp xếp các phần tử theo chiều dọc */
+	  align-items: center; /* Căn giữa các phần tử theo chiều ngang */
+	  justify-content: center; /* Căn giữa các phần tử theo chiều dọc */
+	  padding: 10px;
+	}
+  
+	.introduce-gif {
+	  margin-bottom: 0px; /* Khoảng cách giữa GIF và title */
+	  width: 50%; /* Đảm bảo GIF chiếm toàn bộ chiều rộng */
+	  flex: 0 0 34%; /* Chiếm 50% chiều rộng, không co giãn */
+	}
+  
+	.introduce-text-container {
+	  flex: none; /* Không co giãn */
+	  padding: 0; /* Xóa padding */
+	}
+  
+	.introduce-title {
+	  margin: 0px 0; /* Khoảng cách trên và dưới title */
+	  text-align: center;
+	  h1 {
+		margin: 20px;
+		font: normal normal normal 45px/22px BoldenVan;
+		letter-spacing: 2px;
+	  }
+	}
+  
+	.introduce-text {
+		font: normal normal normal 25px/26px FUNGIS;
+		text-align: center;
+	  
+		h1 {
+		  font: normal normal normal 25px/26px FUNGIS;
+		  margin: 0; // Loại bỏ khoảng cách giữa các đoạn
+		  padding-bottom: 10px; // Nếu cần, bạn có thể thêm khoảng cách giữa các đoạn
+		}
+	  }
+  }
+
